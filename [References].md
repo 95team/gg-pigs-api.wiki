@@ -1,4 +1,4 @@
-## Posts
+## References
 
 ### 1. Test Stub 이란?
 - https://beomseok95.tistory.com/294
