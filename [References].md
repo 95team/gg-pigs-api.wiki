@@ -24,3 +24,8 @@
 
 ### 8. TLS check (1.0, 1.1)
 - https://www.ssllabs.com/ssltest/index.html 
+
+### 9. Jacoco
+- https://docs.gradle.org/current/userguide/jacoco_plugin.html
+- https://woowabros.github.io/experience/2020/02/02/jacoco-config-on-gradle-project.html
+- https://bottom-to-top.tistory.com/36
