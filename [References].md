@@ -29,3 +29,9 @@
 - https://docs.gradle.org/current/userguide/jacoco_plugin.html
 - https://woowabros.github.io/experience/2020/02/02/jacoco-config-on-gradle-project.html
 - https://bottom-to-top.tistory.com/36
+
+### 10. -
+- Spring Argument Resolver
+- org.apache.commons.lang3.builder
+- org.apache.commons.lang3.StringUtils
+- com.google.common.base.Preconditions
