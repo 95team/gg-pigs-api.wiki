@@ -35,3 +35,4 @@
 - org.apache.commons.lang3.builder
 - org.apache.commons.lang3.StringUtils
 - com.google.common.base.Preconditions
+- EH Cache
