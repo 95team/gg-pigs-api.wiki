@@ -36,3 +36,4 @@
 - org.apache.commons.lang3.StringUtils
 - com.google.common.base.Preconditions
 - EH Cache
+- https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/
